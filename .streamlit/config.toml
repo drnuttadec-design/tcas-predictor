@@ -1,0 +1,39 @@
+[theme]
+primaryColor="#667eea"
+backgroundColor="#ffffff"
+secondaryBackgroundColor="#f0f2f6"
+textColor="#262730"
+font="sans serif"
+
+[server]
+headless = true
+port = 8501
+```
+
+---
+
+## 🎨 **ไฟล์นี้ทำอะไร?**
+
+### **กำหนดสีและธีมของเว็บ**
+
+| การตั้งค่า | ค่า | ผลลัพธ์ |
+|------------|-----|---------|
+| `primaryColor` | `#667eea` | 🟣 สีม่วงสำหรับปุ่ม/slider |
+| `backgroundColor` | `#ffffff` | ⬜ พื้นหลังขาว |
+| `secondaryBackgroundColor` | `#f0f2f6` | ◻️ พื้นหลังเทาอ่อน |
+| `textColor` | `#262730` | ⬛ ตัวอักษรเทาเข้ม |
+
+---
+
+## ⚠️ **ข้อสำคัญ!**
+
+### **ชื่อต้องถูกต้อง**
+```
+✅ .streamlit/config.toml    ← ถูก (มีจุดนำหน้า)
+❌ streamlit/config.toml     ← ผิด (ไม่มีจุด)
+```
+
+### **ตำแหน่งต้องถูก**
+```
+✅ repository-root/.streamlit/config.toml
+❌ repository-root/src/.streamlit/config.toml
